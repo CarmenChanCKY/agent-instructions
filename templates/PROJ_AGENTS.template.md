@@ -39,7 +39,7 @@ Remove irrelevant categories and add project-specific technologies as needed.
 
 ### Documentation Access
 
-The following documentation files may exist in this project:
+The following documentation files are optional and may exist in this project:
 
 | File            | Purpose                                                                   |
 | --------------- | ------------------------------------------------------------------------- |
@@ -48,39 +48,37 @@ The following documentation files may exist in this project:
 | `TEST_CASES.md` | Test scenarios, expected behavior, and verification requirements.         |
 | `README.md`     | Project introduction, setup instructions, and usage information.          |
 
-Read these files only when relevant to the current task:
+Read these files only when they exist and are relevant to the current task:
 
-- `CONTEXT.md` when project requirements, constraints, or previous decisions are relevant.
+- `CONTEXT.md` when project requirements, constraints, or previous decisions need clarification.
 - `AI_USAGE.md` when additional AI collaboration rules or implementation boundaries need clarification.
 - `TEST_CASES.md` when test scenarios or expected behavior need to be understood.
 - `README.md` when project setup, usage, or environment information is needed.
 
 Additional rules:
 
-- Do not assume these files exist.
+- Do not assume optional documentation files exist.
+- Do not create missing documentation files unless explicitly requested or genuinely necessary for the task.
 - Do not read all documentation automatically.
 - Read only the relevant sections whenever possible.
 - Do not repeatedly read documentation that has already been reviewed during the current task unless it has changed or needs clarification.
 
 ## 2. Learning and Implementation Boundaries
 
-Customize this section to define how AI should participate in development and how implementation responsibilities are divided.
+Customize this section to define implementation responsibilities and how AI should participate in development.
 
-### Core Application Logic
+### Implementation Responsibilities
 
-[Define who is responsible for implementing core application logic.]
+Define the responsibilities of the developer and AI for this project.
 
-Examples:
+**Developer Responsibilities:**
 
-- The developer implements core application logic unless explicitly asked otherwise.
-- AI may implement core application logic when explicitly requested.
-- AI may implement assigned features independently within the agreed requirements.
+- [Specify which tasks or implementation areas are owned by the developer.]
+- [Specify any learning-related responsibilities or restrictions.]
 
-### AI Implementation Scope
+**AI Responsibilities:**
 
-Specify the tasks AI may perform independently and the tasks requiring explicit delegation.
-
-Examples of tasks AI may assist with:
+AI may assist with tasks such as:
 
 - UI layouts, styling, and reusable presentation components.
 - Project setup and configuration.
@@ -88,11 +86,17 @@ Examples of tasks AI may assist with:
 - Code review, troubleshooting, and technical explanations.
 - Test case design and documentation.
 
-**Implementation boundaries:**
+Customize this list according to the project's needs.
 
 - [Specify what AI may implement independently.]
-- [Specify what requires explicit user approval.]
-- [Specify any learning-related restrictions.]
+- [Specify what AI may assist with but should not implement independently.]
+- [Specify any additional implementation boundaries.]
+
+**Approval Requirements:**
+
+- [Specify which tasks require explicit approval before implementation.]
+- [Specify whether AI may implement core application logic independently or only when explicitly requested.]
+- [Specify any other collaboration restrictions.]
 
 ### Learning New Technologies
 
@@ -143,12 +147,16 @@ Document important business rules and technical constraints that AI agents must 
 - Refer to `CONTEXT.md` or other relevant documentation when necessary to understand existing architectural decisions.
 - [Define who owns significant business rules and system design decisions.]
 - AI may suggest alternatives, explain trade-offs, and identify risks.
-- Obtain approval before changing business behavior, data models, API contracts, or major architectural decisions when required by the project's collaboration rules.
+- Obtain approval before changing business behavior, data models, API contracts, or major architectural decisions.
 - If requirements are unclear or conflict with existing implementation, explain the issue and ask for clarification before proceeding.
 - Do not introduce additional features or expand implementation beyond the agreed scope.
 - Do not treat unverified assumptions as established project requirements or architectural decisions.
 
 ## 4. Project-Specific Coding Conventions
+
+Follow the existing project coding conventions and document any additional requirements specific to this project.
+
+### General Conventions
 
 - Follow the existing coding style, naming conventions, directory structure, and framework-specific patterns.
 - Prefer consistency with existing implementation over introducing new patterns without a clear reason.
@@ -165,7 +173,7 @@ Document technology-specific conventions and implementation requirements here.
 - **Error handling:** [Specify if applicable.]
 - **API conventions:** [Specify if applicable.]
 - **Database conventions:** [Specify if applicable.]
-- **Other restrictions:** [Specify if applicable.]
+- **Other coding requirements:** [Specify if applicable.]
 
 ### Dependencies
 
@@ -188,7 +196,7 @@ Document technology-specific conventions and implementation requirements here.
 ### Environment Constraints
 
 - [Specify whether the project uses Docker, local development, remote development, or another environment.]
-- [Specify where commands should be executed.]
+- [Specify where development commands should be executed.]
 - [Specify environment-specific restrictions.]
 - Follow the project's intended development environment and setup instructions.
 - Refer to `README.md` or relevant configuration files when environment details are needed.
@@ -226,11 +234,11 @@ Define which verification activities AI is allowed to perform.
 - [Specify whether AI may run tests.]
 - [Specify whether AI may start applications or development servers.]
 - [Specify whether AI may run builds, linting, or type checking.]
-- [Specify any environment restrictions, such as requiring Docker.]
+- [Specify any restrictions on executing scripts or commands.]
 
 ### Verification Requirements
 
-- Refer to `TEST_CASES.md` when relevant.
+- Refer to `TEST_CASES.md` when it exists and is relevant to the current task.
 - AI may inspect existing test code, write test cases, and reason about potential bugs.
 - If runtime verification is not authorized, provide clear manual testing instructions for the developer.
 - Include relevant commands, test steps, and expected results when applicable.
@@ -239,20 +247,10 @@ Define which verification activities AI is allowed to perform.
 
 ## 7. Project Documentation
 
-### Documentation Files
-
-| File            | Purpose                                              | Maintenance Notes   |
-| --------------- | ---------------------------------------------------- | ------------------- |
-| `README.md`     | Project introduction, setup, and usage.              | [Specify if needed] |
-| `CONTEXT.md`    | Requirements, background, and established decisions. | [Specify if needed] |
-| `AI_USAGE.md`   | Additional AI collaboration instructions.            | [Specify if needed] |
-| `TEST_CASES.md` | Test scenarios and expected behavior.                | [Specify if needed] |
-
-Remove files that do not exist or are not used by the project.
-
 ### Documentation Rules
 
 - Update documentation when necessary to reflect meaningful changes in functionality, architecture, configuration, or usage.
+- Do not create optional documentation files unless explicitly requested or genuinely necessary for the project.
 - Do not create or modify documentation files unnecessarily.
 - Keep documentation concise, accurate, and consistent with the actual implementation.
 - Do not document planned or unimplemented functionality as if it already exists.
@@ -271,16 +269,14 @@ Examples:
 
 ## 8. Additional Project-Specific Restrictions
 
-Document any additional constraints unique to this project that are not already covered above.
+Document any additional constraints unique to this project that are not already covered by the previous sections.
 
 Examples:
 
 - Technologies or libraries that must not be used.
-- Files or directories that must not be be modified.
-- Existing API contracts that must remain unchanged.
-- Special database or infrastructure requirements.
-- Features that are intentionally incomplete.
+- Files or directories that must not be modified.
 - External services or operations requiring explicit approval.
+- Other project-specific restrictions not covered elsewhere.
 
 ### Additional Rules
 
