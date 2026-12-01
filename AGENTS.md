@@ -1,5 +1,5 @@
 <!--
-Template-Version: 1.0.0
+Template-Version: 1.1.0
 -->
 
 # AGENTS.md
@@ -11,6 +11,7 @@ Template-Version: 1.0.0
 - Project-level instructions may introduce stricter or more specific requirements but must not silently override global restrictions.
 - If project-level instructions conflict with these global rules, follow the stricter restriction or ask the user for clarification when the conflict cannot be resolved.
 - If `PROJ_AGENTS.md` does not exist, inform the user when project-specific instructions are needed.
+- When a task involves designing, writing, reviewing, or running tests, also read the project's `TESTING_AGENTS.md`, if it exists.
 - Do not repeatedly read the same instructions during the current task unless they have changed or need clarification.
 
 ## 2. Collaboration and Learning
@@ -110,6 +111,7 @@ Template-Version: 1.0.0
 - Do not run tests, start applications, execute builds, run linters, or perform type checking unless explicitly requested by the user.
 - AI may inspect test code, write test cases, and reason about potential bugs without executing the project.
 - AI may suggest additional test scenarios and identify missing edge cases.
+- Follow `TESTING_AGENTS.md` for test case design, test integrity, database safety, and execution permissions.
 - After making changes, provide clear manual verification instructions when applicable.
 - Include relevant commands, test steps, and expected results.
 - If runtime verification is needed, explain the proposed steps and ask the user to execute them.

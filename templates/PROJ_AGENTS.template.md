@@ -1,5 +1,5 @@
 <!--
-Template-Version: 1.0.0
+Template-Version: 1.1.0
 -->
 
 # PROJ_AGENTS.md

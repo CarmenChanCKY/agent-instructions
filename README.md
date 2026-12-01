@@ -9,6 +9,7 @@ This repository provides a consistent way to define how AI coding agents should 
 ```text
 agent-instructions/
 ├── AGENTS.md
+├── TESTING_AGENTS.md
 ├── templates/
 │   └── PROJ_AGENTS.template.md
 ├── VERSION
@@ -19,6 +20,7 @@ agent-instructions/
 | File                                | Purpose                                              |
 | ----------------------------------- | ---------------------------------------------------- |
 | `AGENTS.md`                         | Global instructions for AI coding agents.            |
+| `TESTING_AGENTS.md`                 | Testing-specific instructions for AI coding agents.  |
 | `templates/PROJ_AGENTS.template.md` | Reusable template for project-specific instructions. |
 | `VERSION`                           | Current repository version.                          |
 | `CHANGELOG.md`                      | Record of changes between versions.                  |
@@ -31,7 +33,13 @@ Copy `AGENTS.md` into the root directory of your project.
 
 It defines the general collaboration rules, implementation boundaries, security requirements, and code quality expectations for AI coding agents.
 
-### 2. Set Up Project-Specific Instructions
+### 2. Set Up Testing Instructions
+
+Copy `TESTING_AGENTS.md` into the root directory of your project alongside `AGENTS.md`.
+
+It defines test case design, test integrity, database safety, and execution boundaries for AI coding agents.
+
+### 3. Set Up Project-Specific Instructions
 
 Copy `templates/PROJ_AGENTS.template.md` into your project root and rename it to `PROJ_AGENTS.md`.
 
@@ -47,7 +55,7 @@ Customize it to describe the project's:
 
 `PROJ_AGENTS.md` supplements the global `AGENTS.md` and should contain only project-specific instructions.
 
-### 3. Customize the Template with AI
+### 4. Customize the Template with AI
 
 You can ask an AI coding agent to inspect your project and customize the template based on the actual codebase.
 
