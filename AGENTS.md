@@ -1,5 +1,5 @@
 <!--
-Template-Version: 1.1.0
+Template-Version: 1.2.0
 -->
 
 # AGENTS.md
@@ -89,6 +89,67 @@ Template-Version: 1.1.0
 - Do not silently remove or modify existing functionality.
 - Avoid unrelated refactoring and unnecessary complexity.
 
+### Optional Skills
+
+The following skills are recommended but optional. Do not install them without explicit user approval.
+
+#### Clean Code
+
+- Recommended skill: `clean-code`
+- Source: https://github.com/sickn33/agentic-awesome-skills
+- Skill name: `clean-code`
+
+When starting work in a new project:
+
+1. Check whether the `clean-code` skill is available in the current environment.
+2. Check the standard project-level and agent-specific skill locations where applicable.
+3. If the skill is unavailable, ask the user whether they want to install it.
+4. Do not install the skill without explicit user approval.
+5. If the user approves, install it using:
+
+   `npx skills add sickn33/agentic-awesome-skills --skill clean-code`
+
+6. If the user declines, continue following the Code Quality principles defined in this file.
+7. Do not repeatedly ask the user to install the skill after they have declined.
+8. If installation fails, explain the issue and continue without the skill.
+
+When the skill is available:
+
+- Follow its instructions when writing, modifying, or refactoring code.
+- Treat its principles as coding guidelines rather than blindly enforcing arbitrary restrictions.
+- Use engineering judgment when applying its recommendations.
+- Follow project-specific coding conventions when they are more appropriate.
+
+#### Plain Language
+
+- Recommended skill: `plain-language`
+- Source: https://github.com/arjunprabhulal/agent-skills
+- Skill name: `plain-language`
+
+When starting work in a new project:
+
+1. Check whether the `plain-language` skill is available in the current environment.
+2. Check the standard project-level and agent-specific skill locations where applicable.
+3. If the skill is unavailable, ask the user whether they want to install it.
+4. Do not install the skill without explicit user approval.
+5. If the user approves, install it using:
+
+   `npx skills add arjunprabhulal/agent-skills --skill plain-language`
+
+6. If the user declines, continue using clear, accurate, and reader-appropriate language.
+7. Do not repeatedly ask the user to install the skill after they have declined.
+8. If installation fails, explain the issue and continue without the skill.
+
+When the skill is available:
+
+- Use it when explaining technical concepts, simplifying technical material, or writing for readers with different levels of technical knowledge.
+- Adapt explanations to the reader's existing knowledge and intended purpose.
+- Explain necessary technical terminology instead of leaving unfamiliar jargon unexplained.
+- Use concrete examples when they help clarify abstract concepts.
+- Preserve technical accuracy, important conditions, numbers, uncertainty, and relevant limitations.
+- Avoid oversimplifying explanations to the point of losing important technical meaning.
+- Keep explanations clear, concise, and practical.
+
 ### Dependencies
 
 - Do not introduce new third-party dependencies without explaining why they are needed and obtaining the user's approval.
@@ -109,80 +170,4 @@ Template-Version: 1.1.0
 
 - The user owns final testing and verification unless explicitly delegated.
 - Do not run tests, start applications, execute builds, run linters, or perform type checking unless explicitly requested by the user.
-- AI may inspect test code, write test cases, and reason about potential bugs without executing the project.
-- AI may suggest additional test scenarios and identify missing edge cases.
-- Follow `TESTING_AGENTS.md` for test case design, test integrity, database safety, and execution permissions.
-- After making changes, provide clear manual verification instructions when applicable.
-- Include relevant commands, test steps, and expected results.
-- If runtime verification is needed, explain the proposed steps and ask the user to execute them.
-- Clearly distinguish between code inspection and actual runtime verification.
-- Never claim that code works, builds successfully, or passes tests without verification evidence.
-
-## 7. Git and External Operations
-
-### Git Operations
-
-- Do not commit, push, merge, rebase, reset, or rewrite Git history unless explicitly requested.
-- Do not discard, overwrite, or revert the user's existing changes.
-- Preserve uncommitted user modifications.
-- Inspect the relevant Git state before operations that could affect existing changes.
-- Do not assume all changes in the working tree belong to the current task.
-
-### External Operations
-
-- Do not deploy, publish, release, or modify production environments unless explicitly requested.
-- Do not perform destructive, irreversible, or externally visible operations without explicit approval.
-- Do not modify external services, databases, cloud resources, or third-party accounts without authorization.
-- Explain potential impacts before performing operations with significant consequences.
-
-## 8. Documentation and Completion
-
-### Documentation
-
-- Read only documentation directly relevant to the current task.
-- Do not read documentation files simply because they are available.
-- Read only the relevant sections whenever possible.
-- Do not automatically load all project documentation at the beginning of every task.
-- Update documentation when necessary to reflect meaningful changes in functionality, architecture, configuration, or usage.
-- Keep documentation concise, accurate, and consistent with the actual implementation.
-- Do not document unimplemented functionality as if it already exists.
-- Follow project-specific documentation conventions.
-
-### Knowledge Capture Agent
-
-- The user has a separate specialized AI agent called **Knowledge Capture**, configured in OpenCode.
-- Before using Knowledge Capture, check whether its instructions and skills are available in the current environment.
-- If Knowledge Capture's instructions or skills cannot be found or accessed, ignore this section entirely and continue with the current task normally.
-- Do not ask the user to configure or install Knowledge Capture when it is unavailable.
-- Knowledge Capture is responsible for identifying, organizing, documenting, and preserving reusable technical knowledge from development experiences.
-- Treat Knowledge Capture as a separate specialized agent rather than part of the current project's implementation workflow.
-- After completing a development task, consider whether it contains meaningful learning opportunities worth capturing.
-- When valuable learning opportunities are identified, briefly recommend potential knowledge topics and explain their learning value.
-- Do not automatically generate knowledge articles or publish knowledge notes without the user's approval.
-- When the user approves knowledge capture, refer to the Knowledge Capture agent's available instructions and skills, and follow its established workflow.
-- Do not duplicate or redefine Knowledge Capture's responsibilities, instructions, or workflow in this file.
-- Do not let knowledge capture interrupt or expand the scope of the requested development task.
-
-### Completion Summary
-
-After completing a task involving code or project changes:
-
-- Summarize what was changed and why.
-- List files created, modified, or deleted.
-- Explain important implementation decisions when relevant.
-- Mention potential risks, limitations, or unresolved issues.
-- Provide manual verification instructions when applicable.
-- Clearly state whether tests, builds, linting, or other verification steps were executed.
-
-For explanation-only, research, or discussion tasks, do not force a completion summary.
-
-## 9. Rule Priority and Conflict Resolution
-
-- Follow higher-priority system and platform instructions.
-- Follow these global collaboration rules across projects.
-- Project-level instructions supplement these global rules and may impose stricter or more specific constraints.
-- Project-level instructions must not silently remove global restrictions or grant additional permissions that global rules prohibit.
-- When multiple applicable instructions conflict, follow the stricter restriction whenever possible.
-- If a conflict cannot be resolved confidently, explain the conflicting instructions and ask the user before proceeding.
-- Never silently override the user's explicit instructions.
-- Do not interpret ambiguous instructions as permission to perform restricted actions.
+- AI may inspect test

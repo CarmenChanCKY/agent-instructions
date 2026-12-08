@@ -101,6 +101,17 @@ Finally, summarize the changes and list any unresolved questions requiring my co
 - Optional documentation such as `CONTEXT.md`, `AI_USAGE.md`, and `TEST_CASES.md` does not need to exist in every project.
 - Avoid duplicating global instructions in project-specific files unless additional clarification is necessary.
 
+## Optional Skills
+
+`AGENTS.md` recommends these optional skills to support code quality and clear communication:
+
+| Skill | Purpose | Source |
+| --- | --- | --- |
+| `clean-code` | Apply clean-code principles when writing, modifying, or refactoring code. | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
+| `plain-language` | Explain technical concepts clearly for readers with different levels of experience. | [arjunprabhulal/agent-skills](https://github.com/arjunprabhulal/agent-skills) |
+
+These skills are optional. Do not install them without the user's explicit approval. See `AGENTS.md` for availability checks and installation instructions.
+
 ## Related Repository
 
 [Knowledge Capture](https://github.com/CarmenChanCKY/knowledge-capture)

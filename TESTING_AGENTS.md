@@ -1,5 +1,5 @@
 <!--
-Template-Version: 1.1.0
+Template-Version: 1.2.0
 -->
 
 # TESTING_AGENTS.md
